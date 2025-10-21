@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+#lightswitch {
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(244, 244, 244);
+    color: rgb(54, 54, 54);
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.3);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 3rem;
+    transition: 0.05s ease;
+}
+
+#lightswitch:hover {
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+#lightswitch:active {
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+}
